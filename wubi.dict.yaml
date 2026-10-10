@@ -3639,6 +3639,7 @@ encoder:
 获悉	aqto	10
 功名利禄	aqtp	10
 警衔	aqtq	10
+艾特	aqtr	20
 䓄	aqtr	10	aqtr
 节外生枝	aqts	10
 欧科	aqtu	20
@@ -8543,8 +8544,8 @@ encoder:
 对词	cfyn	10
 对弈	cfyo	10
 圣魔	cfys	10
-圣诞	cfyt	20
-对话	cfyt	10
+对话	cfyt	20
+圣诞	cfyt	10
 对谁	cfyw	10
 通过率	cfyx	10
 对方	cfyy	10
@@ -40901,8 +40902,8 @@ encoder:
 嘘声	khfn	20
 遗志	khfn	10
 足赤	khfo	10
-路过	khfp	50
-跳过	khfp	40
+跳过	khfp	50
+路过	khfp	40
 跨过	khfp	30
 跃过	khfp	20
 躂	khfp	10	khfp
@@ -64940,8 +64941,8 @@ encoder:
 推三阻四	rdbl	10
 排出	rdbm	20
 拔出	rdbm	10
-排除	rdbw	30
-排队	rdbw	20
+排队	rdbw	30
+排除	rdbw	20
 拔除	rdbw	10
 拔	rdc	10	rdcy
 排戏	rdca	10
