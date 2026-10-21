@@ -76898,9 +76898,9 @@ encoder:
 先人	tfww	30
 待人	tfww	20
 丢份	tfww	10
-行货	tfwx	30
-自动化	tfwx	20
 造化	tfwx	10
+自动化	tfwx	20
+行货	tfwx	30
 选集	tfwy	70
 第二集	tfwy	60
 身无分文	tfwy	50
@@ -78962,6 +78962,7 @@ encoder:
 黴	tmgt	30	tmgt
 㣲	tmgt	20	tmgt
 徴	tmgt	10	tmgt
+躺平	tmgu	20
 䅱	tmgu	10	tmgu
 币	tmh	20	tmhk
 秈	tmh	10	tmh
