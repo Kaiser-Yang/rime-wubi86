@@ -52124,6 +52124,7 @@ encoder:
 性状	ntud	30
 改判	ntud	20
 改卷	ntud	10
+发癫	ntuf	20
 改装	ntuf	10
 发病	ntug	20
 性病	ntug	10
@@ -90493,6 +90494,7 @@ encoder:
 伎	wfc	20	wfcy
 郐	wfcb	20	wfcb
 㑢	wfcb	10	wfcb
+传参	wfcd	10
 佳能	wfce	10
 坐井观天	wfcg	10
 刽	wfcj	10	wfcj
