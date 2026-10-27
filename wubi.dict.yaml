@@ -16946,6 +16946,7 @@ encoder:
 䐪	ewye	10	ewye
 脽	ewyg	10	ewyg
 臇	ewym	10	ewym
+脸盲	ewyn	30
 腍	ewyn	20	ewyn
 肣	ewyn	10	ewyn
 膲	ewyo	10	ewyo
@@ -18924,7 +18925,8 @@ encoder:
 超时	fhjf	30
 越野	fhjf	20
 趕	fhjf	10	fhjf
-真是	fhjg	50
+真是	fhjg	60
+起量	fhjg	50
 真题	fhjg	40
 越是	fhjg	30
 超量	fhjg	20
@@ -25311,8 +25313,8 @@ encoder:
 不算	gith	30
 还算	gith	20
 不息	gith	10
-不得	gitj	50
-还得	gitj	40
+还得	gitj	50
+不得	gitj	40
 不利	gitj	30
 不复	gitj	20
 一泻千里	gitj	10
@@ -26604,6 +26606,8 @@ encoder:
 理发师	gnjg	10
 开怀畅饮	gnjq	10
 开心果	gnjs	10
+不愧是我	gnjt	10
+不愧是你	gnjw	10
 班尼路	gnkh	10
 瓦器	gnkk	10
 与民同乐	gnmq	10
@@ -49056,7 +49060,7 @@ encoder:
 内码	mwdc	10
 内有	mwde	10
 肉感	mwdg	10
-内存	mwdh	10
+内在	mwdh	10
 内耗	mwdi	10
 内页	mwdm	20
 内面	mwdm	10
@@ -58109,6 +58113,7 @@ encoder:
 窗框	pwsa	10
 穿梭	pwsc	10
 穹顶	pwsd	10
+究极	pwse	20
 窝棚	pwse	10
 穷酸	pwsg	10
 空想	pwsh	10
@@ -67633,8 +67638,8 @@ encoder:
 拟订	rnys	10
 扬州	rnyt	20
 气话	rnyt	10
-所说	rnyu	20
-据说	rnyu	10
+据说	rnyu	20
+所说	rnyu	10
 氦	rnyw	10	rnyw
 所言	rnyy	50
 拟议	rnyy	40
@@ -92824,6 +92829,7 @@ encoder:
 父女	wqvv	20
 分外妖娆	wqvv	10
 爹娘	wqvy	10
+低优	wqwd	30
 低估	wqwd	20
 仰仗	wqwd	10
 低值	wqwf	10
@@ -93653,6 +93659,7 @@ encoder:
 傍晌	wujt	10
 倍	wuk	10	wukg
 低头哈腰	wuke	10
+何意味	wukf	20
 傅立叶	wukf	10
 伴唱	wukj	10
 化妆品	wukk	10
@@ -101090,6 +101097,7 @@ encoder:
 高妙	ymvi	10
 识骨寻踪	ymvk	10
 讷	ymw	10	ymwy
+高优	ymwd	40
 高估	ymwd	30
 设伏	ymwd	20
 调优	ymwd	10
@@ -101779,6 +101787,8 @@ encoder:
 变异	yona	10
 恋情	yong	10
 弯眉	yonh	10
+变慢	yonj	10
+变快	yonn	40
 变局	yonn	30
 蛮快	yonn	20
 䛧	yonn	10	yonn
