@@ -29,6 +29,7 @@ engine:
     # - lua_processor@switch_processor
   segmentors:
     - ascii_segmentor
+    - lua_segmentor@raw_ascii
     - matcher
     - affix_segmentor@pinyin_reverse_lookup
     - abc_segmentor
