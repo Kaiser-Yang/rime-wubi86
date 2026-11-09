@@ -5,20 +5,20 @@ name: wubi
 version: "0.1"
 sort: by_weight
 columns:
-  - text
-  - code
-  - weight
-  - stem
+        - text
+        - code
+        - weight
+        - stem
 encoder:
-  exclude_patterns:
-    - ^z.*$
-  rules:
-    - length_equal: 2
-      formula: AaAbBaBb
-    - length_equal: 3
-      formula: AaBaCaCb
-    - length_in_range: [4, 32]
-      formula: AaBaCaZa
+        exclude_patterns:
+                - ^z.*$
+        rules:
+                - length_equal: 2
+                  formula: AaAbBaBb
+                - length_equal: 3
+                  formula: AaBaCaCb
+                - length_in_range: [4, 32]
+                  formula: AaBaCaZa
 ...
 工	a	30	aaaa
 式	aa	30	aad
@@ -1545,6 +1545,7 @@ encoder:
 戈多	agqq	10
 薚	agqr	10	agqr
 蔜	agqt	10	agqt
+七留	agqy	10
 匡扶	agrf	10
 七年	agrh	10
 匪夷所思	agrl	10
@@ -3447,6 +3448,7 @@ encoder:
 蔚然成风	aqdm	10
 䔳	aqdo	10	aqdo
 荆钗布裙	aqdp	10
+蓝色大肥鱼	aqdq	20
 匹克	aqdq	10
 敬奉	aqdw	10
 薝	aqdy	10	aqdy
@@ -3683,7 +3685,6 @@ encoder:
 欧体	aqws	10
 殴伤	aqwt	10
 区位	aqwu	20
-区分	aqwv	10
 艾伦	aqww	20
 苞谷	aqww	10
 欧化	aqwx	10
@@ -10674,7 +10675,8 @@ encoder:
 有错	deqa	10
 有色	deqc	10
 鬓角	deqe	10
-有钱	deqg	20
+大肥鱼	deqg	20
+有钱	deqg	10
 鬇	deqh	10	deqh
 有名	deqk	20
 䯺	deqk	10	deqk
@@ -13065,6 +13067,7 @@ encoder:
 成瘾	dnub	10
 大发慈悲	dnud	20
 万状	dnud	10
+大展拳脚	dnue	10
 盛装	dnuf	20
 雄心壮志	dnuf	10
 成章	dnuj	10
@@ -17681,8 +17684,8 @@ encoder:
 动摇	fcre	10
 劫持	fcrf	10
 动兵	fcrg	10
-去年	fcrh	20
-去掉	fcrh	10
+去掉	fcrh	20
+去年	fcrh	10
 支撑	fcri	10
 运气	fcrn	20
 动气	fcrn	10
@@ -24573,6 +24576,7 @@ encoder:
 五人	ggww	20
 歪歪斜斜	ggww	10
 王华	ggwx	10
+一集	ggwy	20
 王储	ggwy	10
 琵	ggx	10	ggxx
 环绕	ggxa	10
@@ -24864,6 +24868,7 @@ encoder:
 下手	ghrt	20
 正手	ghrt	10
 下拉	ghru	10
+下推	ghrw	20
 下挫	ghrw	10
 下棋	ghsa	10
 政权	ghsc	10
@@ -26860,6 +26865,7 @@ encoder:
 严冬	gotu	10
 来往	goty	20
 来稿	goty	10
+来着	goud	20
 来头	goud	10
 恶斗	gouf	10
 殚精竭虑	gouh	10
@@ -31535,6 +31541,7 @@ encoder:
 满腔热情	iern	20
 满腔热忱	iern	10
 涂脂抹粉	iero	10
+小助手	iert	10
 浮标	iesf	10
 浮想	iesh	10
 淫棍	iesj	10
@@ -39252,6 +39259,7 @@ encoder:
 星座	jtyw	30
 昨夜	jtyw	20
 星夜	jtyw	10
+星广	jtyy	20
 䛓	jtyy	10	jtyy
 暗	ju	20	jujg
 暗藏	juad	10
@@ -41814,6 +41822,7 @@ encoder:
 哫	kkhy	10	kkhy
 踌躇满志	kkif	10
 口沫	kkig	10
+嚎哭深渊	kkii	20
 口水	kkii	10
 口渴	kkij	10
 蹑足潜踪	kkik	10
@@ -43437,6 +43446,7 @@ encoder:
 哼哧	kykf	10
 咳嗽	kykg	10
 哼唱	kykj	10
+嚎哭	kykk	20
 听诊器	kykk	10
 咳喘	kykm	10
 嚎叫	kykn	10
@@ -63068,11 +63078,11 @@ encoder:
 㹼	qtqo	10	qtqo
 猎杀	qtqs	20
 多种多样	qtqs	10
+狠狠	qtqt	200
 狐狸	qtqt	190
 狡猾	qtqt	180
 狗狗	qtqt	170
 猫猫	qtqt	160
-狠狠	qtqt	150
 逛逛	qtqt	140
 狼狈	qtqt	130
 猩猩	qtqt	120
@@ -67686,6 +67696,7 @@ encoder:
 挖取	rpbc	10
 近卫	rpbg	10
 挖出	rpbm	10
+拉完了	rpbn	10
 迫降	rpbt	10
 探险	rpbw	30
 擦除	rpbw	20
@@ -77389,8 +77400,8 @@ encoder:
 生俘	tgwe	10
 重传	tgwf	30
 和事佬	tgwf	20
-重合	tgwg	20
-生命	tgwg	10
+生命	tgwg	20
+重合	tgwg	10
 重修	tgwh	20
 每一个	tgwh	10
 生僻	tgwn	10
@@ -80138,6 +80149,7 @@ encoder:
 矫揉造作	trtw	10
 特稿	trty	10
 犈	trub	10	trub
+特判	trud	50
 牧羊	trud	40
 延年益寿	trud	30
 㹍	trud	20	trud
@@ -85228,6 +85240,7 @@ encoder:
 奖金	uqqq	10
 交锋	uqqt	20
 盗猎	uqqt	10
+次留	uqqy	30
 䇋	uqqy	20	uqqy
 瘹	uqqy	10	uqqy
 交拜	uqrd	10
@@ -87205,6 +87218,7 @@ encoder:
 好点	vbhk	20
 好战	vbhk	10
 好些	vbhx	10
+好治	vbic	20
 好汉	vbic	10
 好小	vbih	10
 好学	vbip	20
@@ -88293,9 +88307,11 @@ encoder:
 如水	vkii	10
 如常	vkip	10
 如注	vkiy	10
+召唤师	vkjg	30
 如题	vkjg	20
 如是	vkjg	10
 刟	vkjh	10	vkjh
+召唤师峡谷	kkjw	10
 如遇	vkjm	10
 如归	vkjv	10
 嬋	vkkf	10	vkkf
@@ -100037,6 +100053,7 @@ encoder:
 諕	yham	10	yham
 店子	yhbb	10
 让出	yhbm	10
+广点通	yhce	10
 诐	yhcy	20	yhcy
 詖	yhcy	10	yhcy
 店面	yhdm	10
@@ -100459,6 +100476,7 @@ encoder:
 康师傅	yjwg	10
 这时候	yjwh	10
 课件	yjwr	10
+这是什么	yjwt	20
 课余	yjwt	10
 证明人	yjww	10
 刘华	yjwx	10
@@ -103957,9 +103975,9 @@ encoder:
 文明	yyje	30
 这说明	yyje	20
 讲文明	yyje	10
-议题	yyjg	40
-这就是	yyjg	30
-设计师	yyjg	20
+这就是	yyjg	40
+设计师	yyjg	30
+议题	yyjg	20
 䜞	yyjg	10	yyjg
 文昌	yyjj	10
 广电	yyjn	10
