@@ -14,6 +14,7 @@ local punctuation_to_commit = {
     [40] = '（',
     [41] = '）',
     [33] = '！',
+    [92] = '、',
 }
 
 -- date and dati support [+]/-[digits] after special function keys to get relative time/date

@@ -7064,7 +7064,8 @@ encoder:
 阧	bufh	10	bufh
 孤立无援	bufr	10
 联考	buft	10
-取决于	bugf	10
+取决于	bugf	20
+陪玩	bugf	10
 䧧	bugt	10	bugt
 耳闻目睹	buhh	10
 耳闻目见	buhm	10
@@ -13979,6 +13980,7 @@ encoder:
 三街六巷	dtua	10
 帮着	dtud	20
 大舌头	dtud	10
+大乱斗	dtuf	10
 大处着眼	dtuh	10
 故意	dtuj	10
 奋笔疾书	dtun	10
@@ -25355,6 +25357,7 @@ encoder:
 下水道	giut	20
 歪道	giut	10
 不准	giuw	10
+瓦学弟	giux	10
 孬	giv	10	givb
 不好	givb	30
 还好	givb	10
@@ -26358,6 +26361,7 @@ encoder:
 天网恢恢	gmnn	10
 两性	gmnt	10
 恵	gmnu	10	gmnu
+天赋异禀	gmny	20
 再以	gmny	10
 两类	gmod	10
 丙烷	gmop	10
@@ -31250,6 +31254,7 @@ encoder:
 尖	id	20	idu
 洛克菲勒	idaa	10
 常春藤	idae	10
+海克斯大乱斗	idau	10
 㵮	idaf	10	idaf
 尖牙	idah	10
 湖东	idai	10
@@ -34322,8 +34327,8 @@ encoder:
 赏阅	ipuu	10
 浓妆	ipuv	10
 学阀	ipuw	10
-堂弟	ipux	20
-学弟	ipux	10
+学弟	ipux	20
+堂弟	ipux	10
 掌门	ipuy	10
 学好	ipvb	10
 濅	ipvc	10	ipvc
@@ -35487,6 +35492,7 @@ encoder:
 活着	itud	40
 海关	itud	20
 洗头	itud	10
+海斗	ituf	20
 少壮	ituf	10
 流行病	itug	10
 泘	ituh	10	ituh
@@ -40728,7 +40734,8 @@ encoder:
 嘘	khag	30	khag
 㖸	khag	20	khag
 噓	khag	10	khag
-忠臣	khah	30
+忠臣	khah	40
+中邪	khah	30
 嘑	khah	20	khah
 蹛	khah	10	khah
 中东	khai	40
@@ -51431,6 +51438,7 @@ encoder:
 快看	nnrh	10
 羽泉	nnri	10
 已近	nnrp	10
+怪怪的	nnrq	10
 惊慌失措	nnrr	20
 惊惶失措	nnrr	10
 快打	nnrs	10
@@ -68791,6 +68799,7 @@ encoder:
 打下	rsgh	10
 打理	rsgj	20
 打更	rsgj	10
+打瓦	rsgn	10
 打来	rsgo	10
 打死	rsgq	10
 打平	rsgu	10
@@ -73227,6 +73236,8 @@ encoder:
 㰑	snns	10	snns
 㯢	snnw	10	snnw
 梞	snny	10	snny
+可怜之人	snpw	10
+可怜之人必有可恨之处	snpt	10
 槢	snrg	10	snrg
 杨朱	snri	10
 杨树	snsc	10
@@ -91923,6 +91934,7 @@ encoder:
 保研	wkdg	10
 保存	wkdh	20
 仲夏	wkdh	10
+人中龙凤	wkdm	10
 促成	wkdn	10
 仲春	wkdw	10
 保胎	wkec	10
@@ -96810,6 +96822,7 @@ encoder:
 织造	xktf	10
 强生	xktg	10
 强自	xkth	10
+犟种	xktk	10
 强身	xktm	10
 织物	xktr	10
 强笑	xktt	10
