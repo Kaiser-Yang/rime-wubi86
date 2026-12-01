@@ -264,6 +264,16 @@ local function filter(input, env)
 	-- local user_data_dir=rime_api.get_user_data_dir()         -- 获取用户目录路径
 	local horizontal=get_horizontal_style(schema_id..".custom.yaml","style/horizontal") or ""
 	CandidateText={}
+	if codetext == env.history_input then
+		for cand in input:iter() do
+			if isgb2312(cand,env)==1 and env.engine.context:get_option("GB2312") or not env.engine.context:get_option("GB2312") then
+				table.insert(CandidateText,cand.text)
+				cand.comment = ''
+				yield(cand)
+			end
+		end
+		return
+	end
 	if spelling_states then
 		for cand in input:iter() do
 			if isgb2312(cand,env)==1 and env.engine.context:get_option("GB2312") or not env.engine.context:get_option("GB2312") then
@@ -281,16 +291,16 @@ local function filter(input, env)
 						local code_comment=env.code_rvdb:lookup(cand.text)
 						if add_comment~=nil or add_comment~="" then
 							if cand.comment == "" then
-								yield(Candidate(spelling_keyword, cand.start, cand._end, cand.text,add_comment))
+								yield(ShadowCandidate(cand, spelling_keyword, cand.text,add_comment, false))
 							else
 								if cand.comment:find("(☯)") then
 									segment.prompt="〈编码："..get_en_code(cand.text, env.spll_rvdb).. "〉"
 									yield(cand)
 								else
 									if utf8.len(cand.text) == 1 and code_comment and not hide_pinyin then
-										yield(Candidate(spelling_keyword, cand.start, cand._end, cand.text,xform(code_comment:gsub('%[(.-),(.-),(.-),(.-)%]', '[%1'..' · '..'%2'..' · '..'%3]'))))
+										yield(ShadowCandidate(cand, spelling_keyword, cand.text,xform(code_comment:gsub('%[(.-),(.-),(.-),(.-)%]', '[%1'..' · '..'%2'..' · '..'%3]')), false))
 									else
-										yield(Candidate(spelling_keyword, cand.start, cand._end, cand.text,add_comment:gsub("〉"," · ") .. cand.comment .. " 〉"))
+										yield(ShadowCandidate(cand, spelling_keyword, cand.text,add_comment:gsub("〉"," · ") .. cand.comment .. " 〉", false))
 									end
 								end
 							end
@@ -383,6 +393,7 @@ end
 
 local function init(env)
 	local config = env.engine.schema.config
+	env.history_input = config:get_string('history/input') or 'z'
 	page_size = env.engine.schema.page_size
 	local abc_extags_size = config:get_list_size('abc_segmentor/extra_tags')
 	env.spll_rvdb = ReverseDb('build/wb_spelling.reverse.bin')

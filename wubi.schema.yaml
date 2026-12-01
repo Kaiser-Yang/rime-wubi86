@@ -37,7 +37,7 @@ engine:
     - fallback_segmentor
   translators:
     - punct_translator
-    - history_translator@history
+    - lua_translator@chinese_history
     - script_translator@pinyin_reverse_lookup
     - table_translator
     - lua_translator@date_ts
@@ -107,7 +107,7 @@ pinyin_reverse_lookup:
     - xform/([jqxy])v/$1u/
 history:
   input: z
-  size: 1
+  size: 3  # 最多保存的词库上屏记录数
   initial_quality: 1
 
 pinyin_reverse_lookup_filter:

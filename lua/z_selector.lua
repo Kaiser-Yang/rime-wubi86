@@ -1,5 +1,7 @@
 -- NOTE: Place this before the speller to avoid z is accepted by the history
 
+local chinese_history = require('chinese_history')
+
 local reject = 0
 local accept = 1
 local pass_to_next = 2
@@ -84,7 +86,10 @@ local function z_selector(key_event, env)
         and candidate_count > 0
         and (key_event.keycode ~= 59 or not is_desktop or candidate_count == 1)
     then
-        env.engine:commit_text(composition.menu:get_candidate_at(0).text .. punctuation)
+        local candidate = composition.menu:get_candidate_at(0)
+        env.engine:commit_text(candidate.text .. punctuation)
+        -- Direct commits bypass the context's commit notifier.
+        chinese_history.record(context, candidate)
         context:clear()
         return accept
     end
