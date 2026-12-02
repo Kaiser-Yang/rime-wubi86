@@ -6065,6 +6065,7 @@ encoder:
 陧	bjf	10	bjfg
 阳城	bjfd	10
 䧉	bjfg	10	bjfg
+出师未捷	bjfr	10
 防晒霜	bjfs	10
 聪明才智	bjft	10
 聪明一世	bjga	10
@@ -7646,6 +7647,7 @@ encoder:
 預	cbdm	10	cbdm
 柔肠	cben	10
 预支	cbfc	10
+预填	cbff	10
 骤雨	cbfg	10
 骤起	cbfh	10
 预示	cbfi	10
@@ -7989,6 +7991,7 @@ encoder:
 双抗	ccry	10
 双杠	ccsa	10
 桑树	ccsc	10
+双标	ccsf	20
 双楠	ccsf	10
 又想	ccsh	10
 难能可贵	ccsk	10
@@ -9210,6 +9213,7 @@ encoder:
 驃	csfi	10	csfi
 马可波罗	csil	10
 驔	csjh	10	csjh
+双标怪	csnc	10
 通配符	cstw	10
 欢歌笑语	csty	10
 颈椎病	csug	10
@@ -22554,6 +22558,7 @@ encoder:
 霍	fwyf	10	fwyf
 䧲	fwyg	10	fwyg
 零售店	fwyh	10
+规训	fwyk	10
 埝	fwyn	20	fwyn
 坅	fwyn	10	fwyn
 䴇	fwyo	30	fwyo
@@ -24411,6 +24416,7 @@ encoder:
 五金	ggqq	20
 形形色色	ggqq	10
 璈	ggqt	10	ggqt
+一键	ggqv	20
 琴键	ggqv	10
 至理名言	ggqy	10
 一把	ggrc	10
@@ -44500,6 +44506,7 @@ encoder:
 车圈	lglu	10
 车轮	lglw	20
 国界	lglw	10
+累不累	lglx	10
 车辙	lgly	10
 辆	lgm	10	lgmw
 国贼	lgma	10
@@ -45197,6 +45204,7 @@ encoder:
 加试	lkya	20
 圆谎	lkya	10
 圆熟	lkyb	10
+回读	lkyf	20
 加诸	lkyf	10
 回请	lkyg	10
 回应	lkyi	10
@@ -46074,6 +46082,7 @@ encoder:
 略差	ltud	10
 轷	ltuh	20	ltuh
 軤	ltuh	10	ltuh
+力竭	ltuj	20
 图章	ltuj	10
 四等奖	ltuq	10
 图新	ltus	10
@@ -61056,6 +61065,7 @@ encoder:
 铜钱	qmqg	30
 铅印	qmqg	20
 钢印	qmqg	10
+乌迪尔	qmqi	10
 铜锣	qmql	10
 钢锯	qmqn	10
 钢锭	qmqp	10
@@ -66805,6 +66815,7 @@ encoder:
 拾遗补缺	rkpr	10
 操神	rkpy	10
 拐角	rkqe	10
+扣钱	rkqg	30
 捐钱	rkqg	20
 捉鱼	rkqg	10
 鬼哭狼嚎	rkqk	10
@@ -70582,6 +70593,7 @@ encoder:
 㨈	ryjg	10	ryjg
 抗日	ryjj	10
 护照	ryjv	10
+投放时段	ryjw	10
 掠影	ryjy	10
 攘	ryk	10	ryke
 摔跤	rykh	20
@@ -76258,6 +76270,7 @@ encoder:
 舲	tewc	20	tewc
 䑾	tewc	10	tewc
 航段	tewd	10
+透传	tewf	30
 乘胜追击	tewf	20
 䑧	tewf	10	tewf
 艙	tewk	20	tewk
@@ -81395,8 +81408,8 @@ encoder:
 每台	txck	10
 繁难	txcw	10
 每套	txdd	10
-第三	txdg	20
-敏感	txdg	10
+敏感	txdg	20
+第三	txdg	10
 身经百战	txdh	10
 每页	txdm	10
 繁盛	txdn	10
@@ -84758,6 +84771,7 @@ encoder:
 闏	umtj	10	umtj
 商务	umtl	10
 意见箱	umts	10
+憋笑	umtt	10
 商科	umtu	10
 商委	umtv	10
 端着	umud	20
@@ -96913,6 +96927,7 @@ encoder:
 细叶	xlkf	10
 絗	xlkg	10	xlkg
 细路	xlkh	10
+细品	xlkk	20
 编辑器	xlkk	10
 细听	xlkr	10
 纝	xlli	10	xlli

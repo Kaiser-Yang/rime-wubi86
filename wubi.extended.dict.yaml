@@ -5,20 +5,20 @@ name: wubi.extended
 version: "0.1"
 sort: by_weight
 columns:
-  - text
-  - code
-  - weight
-  - stem
+        - text
+        - code
+        - weight
+        - stem
 encoder:
-  exclude_patterns:
-    - ^z.*$
-  rules:
-    - length_equal: 2
-      formula: AaAbBaBb
-    - length_equal: 3
-      formula: AaBaCaCb
-    - length_in_range: [4, 90]
-      formula: AaBaCaZa
+        exclude_patterns:
+                - ^z.*$
+        rules:
+                - length_equal: 2
+                  formula: AaAbBaBb
+                - length_equal: 3
+                  formula: AaBaCaCb
+                - length_in_range: [4, 90]
+                  formula: AaBaCaZa
 ...
 一些		99
 七夕		99
@@ -386,7 +386,6 @@ encoder:
 百合		99
 百年		99
 直到		99
-相信		99
 相关		99
 眼光		99
 眼睛		99
@@ -509,7 +508,6 @@ encoder:
 首要		99
 马上		99
 马路		99
-高级		99
 工作	a	20
 了解	b	20
 以为	c	20
@@ -605,6 +603,7 @@ encoder:
 失败	rw	20
 李子	sb	20
 本来	sg	20
+相信	sh	20
 档位	si	20
 查找	sj	20
 可以	sk	20
@@ -636,6 +635,7 @@ encoder:
 衣服	ye	20
 就是	yi	20
 就会	yi	10
+高级	ym	20
 记录	yn	20
 说话	yu	20
 认为	yw	20
