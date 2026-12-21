@@ -2635,6 +2635,7 @@ encoder:
 鄸	alpb	10	alpb
 蘉	alpc	20	alpc
 䒐	alpc	10	alpc
+世界赛	alpf	20
 苗寨	alpf	10
 瞢	alph	20	alph
 䠢	alph	10	alph
@@ -13596,6 +13597,7 @@ encoder:
 百年之后	drpr	10
 原初	drpu	10
 百年之好	drpv	10
+原神	drpy	10
 原色	drqc	20
 磈	drqc	10	drqc
 原名	drqk	10
@@ -18311,9 +18313,9 @@ encoder:
 真真假假	ffww	20
 志士仁人	ffww	10
 土货	ffwx	10
-堵住	ffwy	30
-封住	ffwy	20
-封停	ffwy	10
+封停	ffwy	30
+堵住	ffwy	20
+封住	ffwy	10
 封疆	ffxf	10
 䵷	ffxg	10	ffxg
 无远弗届	ffxn	10
@@ -23067,6 +23069,7 @@ encoder:
 瓁	gawc	10	gawc
 不落俗套	gawd	10
 开会	gawf	10
+开盒	gawg	20
 武侠	gawg	10
 刑侦	gawh	10
 形似	gawn	10
@@ -33550,6 +33553,7 @@ encoder:
 瀴	immv	10	immv
 洞内	immw	10
 㲹	imn	10	imn
+没懂	imna	10
 没敢	imnb	10
 油层	imnf	10
 没收	imnh	10
@@ -51549,6 +51553,7 @@ encoder:
 快充	nnyc	10
 书斋	nnyd	10
 心悦诚服	nnye	10
+已读	nnyf	20
 忌讳	nnyf	10
 书评	nnyg	10
 书店	nnyh	10
@@ -64417,8 +64422,8 @@ encoder:
 找补	rapu	10
 抠	raq	10	raqy
 皂角	raqe	10
-找钱	raqg	30
-摸鱼	raqg	20
+摸鱼	raqg	30
+找钱	raqg	20
 捞钱	raqg	10
 摕	raqh	10	raqh
 撒切尔	raqi	10
@@ -64427,8 +64432,8 @@ encoder:
 搭钩	raqq	10
 拱猪	raqt	20
 擏	raqt	10	raqt
-摸摸	rara	20
-找找	rara	10
+找找	rara	20
+摸摸	rara	10
 拣择	rarc	10
 摸排	rard	10
 拒捕	rarg	10
@@ -68688,6 +68693,7 @@ encoder:
 白嫩	rrvg	10
 气势如虹	rrvj	10
 折刀	rrvn	10
+白嫖	rrvs	10
 白刃	rrvy	10
 拆借	rrwa	20
 手提袋	rrwa	10
@@ -70185,7 +70191,8 @@ encoder:
 失所	rwrn	10
 失控	rwrp	10
 捡的	rwrq	10
-挫折	rwrr	10
+挫折	rwrr	20
+手拿把掐	rwrr	10
 携手	rwrt	60
 抢手	rwrt	50
 失手	rwrt	40
@@ -90719,6 +90726,7 @@ encoder:
 祭司	wfng	30
 传情	wfng	20
 舆情	wfng	10
+倒霉蛋 wfnh	10
 传书	wfnn	20
 舍己	wfnn	10
 敛声屏气	wfnr	10
@@ -97291,6 +97299,7 @@ encoder:
 綰	xpnn	10	xpnn
 缩尺	xpny	10
 缩写	xppg	10
+缩容	xppw	10
 綩	xpqb	10	xpqb
 红褐色	xpqc	10
 缩印	xpqg	10
