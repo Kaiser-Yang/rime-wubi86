@@ -8281,6 +8281,7 @@ encoder:
 能手	cert	10
 熊势	cerv	10
 能指	cerx	10
+验孕棒	cesd	10
 通票	cesf	10
 通配	cesg	10
 勇攀	cesq	10
@@ -25999,6 +26000,7 @@ encoder:
 㰯	gkuw	10	gkuw
 速递	gkux	10
 带好	gkvb	10
+豆姐	gkve	20
 豆奶	gkve	10
 整建	gkvf	20
 敕建	gkvf	10
@@ -47225,6 +47227,7 @@ encoder:
 周代	mfwa	10
 凡夫俗子	mfwb	10
 周公	mfwc	10
+周会	mfwf	20
 财会	mfwf	10
 周全	mfwg	10
 㠝	mfwm	10	mfwm
@@ -48430,6 +48433,7 @@ encoder:
 岁数	mqov	10
 风炉	mqoy	10
 风害	mqpd	10
+凡尔赛	mqpf	20
 风寒	mqpf	10
 风灾	mqpo	10
 见客	mqpt	10
@@ -50137,6 +50141,7 @@ encoder:
 慎	nfh	20	nfhw
 忓	nfh	10	nfh
 㥀	nfhg	10	nfhg
+怯战	nfhk	20
 丮	nfhk	10	nfhk
 慰	nfi	20	nfin
 屚	nfi	10	nfi
@@ -50661,6 +50666,7 @@ encoder:
 收紧	nhjc	10
 疍	nhjg	10	nhjg
 悼	nhjh	10	nhjh
+怯战蜥蜴	nhjj	10
 收监	nhjt	10
 收归	nhjv	10
 疏影	nhjy	10
@@ -55077,6 +55083,7 @@ encoder:
 糖膏	oyyp	10
 这	p	30	ypi
 宽	pa	10	pamq
+字节范	paai	20
 空荡荡	paai	10
 密匝匝	paam	10
 宽限	pabv	10
@@ -66706,6 +66713,7 @@ encoder:
 提前	rjue	10
 提单	rjuj	10
 提问	rjuk	10
+提效	rjuq	20
 提交	rjuq	10
 提亲	rjus	10
 提婚	rjvq	10
@@ -68654,6 +68662,7 @@ encoder:
 抓得	rrtj	10
 白种	rrtk	10
 白血	rrtl	10
+打气筒	rrtm	20
 折射	rrtm	10
 拍手称快	rrtn	10
 掀翻	rrto	10
@@ -75420,6 +75429,7 @@ encoder:
 私愤	tcnf	10
 私情	tcng	10
 牝鸡司晨	tcnj	10
+私发	tcnt	10
 私心	tcny	10
 私家	tcpe	10
 径赛	tcpf	10
@@ -87592,6 +87602,7 @@ encoder:
 退耕	vedi	10
 退而	vedm	10
 退磁	vedu	10
+奶龙	vedx	10
 姐丈	vedy	10
 退股	veem	10
 垦	vef	10	veff
