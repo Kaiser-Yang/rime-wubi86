@@ -18247,8 +18247,8 @@ encoder:
 封顶	ffsd	10
 土楼	ffso	10
 志趣相投	ffsr	10
-土木	ffss	20
-封禁	ffss	10
+封禁	ffss	20
+土木	ffss	10
 土桥	ffst	10
 地址栏	ffsu	10
 墙根	ffsv	10
@@ -27471,6 +27471,7 @@ encoder:
 碧空	grpw	20
 珠帘	grpw	10
 瑰	grq	10	grqc
+互斥锁	grqi	10
 一手包办	grql	10
 珠饰	grqn	10
 一把把	grrc	10
@@ -27846,6 +27847,7 @@ encoder:
 平阳	gubj	10
 一意孤行	gubt	10
 一将难求	gucf	10
+夹道欢迎	gucq	10
 瑳	guda	10	guda
 夹在	gudh	20
 珜	gudh	10	gudh
@@ -41097,6 +41099,7 @@ encoder:
 䠤	khkf	10	khkf
 中号	khkg	20
 呫	khkg	10	khkg
+跑路	khkh	220
 中路	khkh	210
 足足	khkh	200
 跟踪	khkh	190
@@ -66713,8 +66716,8 @@ encoder:
 提前	rjue	10
 提单	rjuj	10
 提问	rjuk	10
-提效	rjuq	20
-提交	rjuq	10
+提交	rjuq	20
+提效	rjuq	10
 提亲	rjus	10
 提婚	rjvq	10
 白蛇传	rjwf	10
@@ -67714,6 +67717,7 @@ encoder:
 失业率	royx	10
 近	rp	30	rpk
 失之东隅	rpab	10
+近期	rpad	30
 按期	rpad	20
 挖苦	rpad	10
 擦鞋	rpaf	10
@@ -68584,6 +68588,7 @@ encoder:
 白象	rrqj	10
 白兔	rrqk	10
 白铜	rrqm	10
+抓包	rrqn	30
 白饭	rrqn	20
 手提包	rrqn	10
 白金	rrqq	10
@@ -69235,6 +69240,7 @@ encoder:
 手持	rtrf	10
 拨乱反正	rtrg	10
 搬掉	rtrh	10
+后知后觉	rtri	20
 手抄	rtri	10
 手提	rtrj	10
 手气	rtrn	20
@@ -81210,6 +81216,7 @@ encoder:
 科伦坡	twfh	10
 穄	twfi	10	twfi
 秉公无私	twft	10
+箪食壶浆	twfu	10
 籅	twfw	20	twfw
 穥	twfw	10	twfw
 筌	twg	20	twgf
@@ -83603,6 +83610,7 @@ encoder:
 病退	ugve	10
 辣妹	ugvf	10
 美妙	ugvi	10
+美刀	ugvn	20
 美妞	ugvn	10
 凄婉	ugvp	10
 美女	ugvv	30
@@ -90997,6 +91005,7 @@ encoder:
 戣	wgda	10	wgda
 从天而降	wgdb	20
 鄈	wgdb	10	wgdb
+合码	wgdc	20
 全码	wgdc	10
 全套	wgdd	30
 命大	wgdd	20
@@ -93027,6 +93036,7 @@ encoder:
 体能	wsce	10
 休矣	wsct	10
 体验	wscw	10
+体感	wsdg	10
 何在	wsdh	20
 休戚	wsdh	10
 体面	wsdm	10
@@ -95935,6 +95945,7 @@ encoder:
 经商	xcum	10
 弘道	xcut	10
 疑难杂症	xcvu	10
+乡巴佬	xcwf	30
 绝对值	xcwf	20
 经传	xcwf	10
 经合	xcwg	20
